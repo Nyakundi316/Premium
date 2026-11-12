@@ -6,9 +6,9 @@ import JsonLd from "../../components/JsonLd";
 import { SITE, whatsappLink } from "../../lib/site";
 import { breadcrumbList } from "../../lib/schema";
 
-const pageTitle = "60mm vs 80mm Cabro Blocks: Which Thickness Do You Need?";
+const pageTitle = "60mm vs 80mm Cabro: Which Thickness Do You Need?";
 const pageDescription =
-  "A practical guide to choosing between 60mm and 80mm cabro blocks in Kenya — traffic loads, typical applications, base preparation and cost implications, with advice for driveways, parking and industrial yards.";
+  "Short answer: 60mm cabro for car driveways, compounds and walkways; 80mm for lorries, parking lots and yards. See the base, cost and traffic differences before you buy in Kenya.";
 
 export const metadata: Metadata = {
   title: { absolute: `${pageTitle} | ${SITE.name}` },
