@@ -1,5 +1,4 @@
 // app/contact/page.jsx
-import Link from "next/link";
 import {
   Phone,
   Mail,
@@ -9,6 +8,7 @@ import {
   ArrowRight,
 } from "lucide-react";
 import { SITE, whatsappLink } from "../lib/site";
+import QuoteForm from "../components/QuoteForm";
 
 export const metadata = {
   title: "Contact & Enquiries",
@@ -61,7 +61,7 @@ export default function ContactPage() {
         </div>
 
         {/* GRID: CONTACT CARD + FORM */}
-        <div className="grid gap-8 md:grid-cols-[1.05fr,1.1fr]">
+        <div className="grid items-start gap-8 md:grid-cols-[1.05fr_1.1fr]">
           {/* LEFT: CONTACT DETAILS */}
           <div className="space-y-5">
             <div className="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-6 shadow-sm">
@@ -196,118 +196,17 @@ export default function ContactPage() {
             </div>
           </div>
 
-          {/* RIGHT: CONTACT FORM */}
+          {/* RIGHT: QUOTE FORM */}
           <div className="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-6 md:p-7 shadow-sm">
             <h2 className="text-base md:text-lg font-semibold mb-2">
-              Send us a quick enquiry
+              Get a quick quote
             </h2>
             <p className="text-sm text-slate-600 mb-5">
-              Share a few details about your project and we&apos;ll get back to
-              you with guidance or a quotation.
+              A few taps and it lands in our inbox. We&apos;ll call you back
+              with guidance or a price.
             </p>
-
-            <form action="/quote" method="get" className="space-y-4">
-              <p className="rounded-lg bg-amber-50 p-3 text-xs text-amber-950">For privacy, this quick form does not place personal details in the URL. Continue to the secure quotation workflow below.</p>
-              {/* Name + Phone */}
-              <div className="grid gap-4 md:grid-cols-2">
-                <div>
-                  <label className="block text-xs font-medium text-slate-700 mb-1.5">
-                    Full Name <span className="text-red-500">*</span>
-                  </label>
-                  <input
-                    type="text"
-                    autoComplete="name"
-                    required
-                    className="w-full rounded-lg border border-slate-300 bg-[#F9FAFB] px-4 py-2.5 text-sm text-slate-900 outline-none focus:border-[#FFC20E] focus:bg-white"
-                    placeholder="e.g. John Kamau"
-                  />
-                </div>
-                <div>
-                  <label className="block text-xs font-medium text-slate-700 mb-1.5">
-                    Phone Number <span className="text-red-500">*</span>
-                  </label>
-                  <input
-                    type="tel"
-                    autoComplete="tel"
-                    required
-                    className="w-full rounded-lg border border-slate-300 bg-[#F9FAFB] px-4 py-2.5 text-sm text-slate-900 outline-none focus:border-[#FFC20E] focus:bg-white"
-                    placeholder="07XX XXX XXX"
-                  />
-                </div>
-              </div>
-
-              {/* Email + Project Type */}
-              <div className="grid gap-4 md:grid-cols-2">
-                <div>
-                  <label className="block text-xs font-medium text-slate-700 mb-1.5">
-                    Email (optional)
-                  </label>
-                  <input
-                    type="email"
-                    autoComplete="email"
-                    className="w-full rounded-lg border border-slate-300 bg-[#F9FAFB] px-4 py-2.5 text-sm text-slate-900 outline-none focus:border-[#FFC20E] focus:bg-white"
-                    placeholder="you@example.com"
-                  />
-                </div>
-                <div>
-                  <label className="block text-xs font-medium text-slate-700 mb-1.5">
-                    Project Type
-                  </label>
-                  <select className="w-full rounded-lg border border-slate-300 bg-[#F9FAFB] px-4 py-2.5 text-sm text-slate-900 outline-none focus:border-[#FFC20E] focus:bg-white">
-                    <option value="">Select option</option>
-                    <option>Home driveway / compound</option>
-                    <option>Commercial parking</option>
-                    <option>Industrial yard / trucks</option>
-                    <option>Walkways / garden / pool</option>
-                    <option>Blocks supply only</option>
-                    <option>Other / not sure</option>
-                  </select>
-                </div>
-              </div>
-
-              {/* Message */}
-              <div>
-                <label className="block text-xs font-medium text-slate-700 mb-1.5">
-                  Tell us about your project{" "}
-                  <span className="text-red-500">*</span>
-                </label>
-                <textarea
-                  required
-                  rows={4}
-                  className="w-full rounded-lg border border-slate-300 bg-[#F9FAFB] px-4 py-2.5 text-sm text-slate-900 outline-none focus:border-[#FFC20E] focus:bg-white resize-none"
-                  placeholder="E.g. approximate area in m², location, type of vehicles, preferred pattern/colour..."
-                />
-              </div>
-
-              {/* Submit + Note */}
-              <div className="pt-2 space-y-2">
-                <button
-                  type="submit"
-                  className="w-full md:w-auto inline-flex items-center justify-center rounded-full bg-[#FFC20E] px-8 py-3 text-sm font-semibold text-[#0D1B30] shadow-sm hover:brightness-95 transition-all"
-                >
-                  Continue to Detailed Quote
-                </button>
-                <p className="text-[11px] text-slate-500">
-                  We&apos;ll contact you via phone or WhatsApp. Your details are
-                  only used for this enquiry.
-                </p>
-              </div>
-            </form>
+            <QuoteForm source="contact_page" />
           </div>
-        </div>
-
-        {/* UNDER FORM CTA */}
-        <div className="mt-10 flex flex-wrap gap-3 text-xs md:text-sm text-slate-600">
-          <span className="font-semibold text-slate-800">
-            Prefer a detailed quotation?
-          </span>
-          <Link
-            href="/quote"
-            className="inline-flex items-center gap-1 text-[#B8860B] hover:text-[#FFC20E] font-semibold"
-          >
-            Use our full quotation form
-            <ArrowRight className="h-3 w-3" />
-          </Link>
         </div>
       </section>
     </main>
