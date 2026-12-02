@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
-const title = "Concrete Products | Cabro Blocks, Culverts & Fencing Posts";
+const title = "Cabro Paving Blocks, Kerbs & Culverts in Kenya";
 const description =
-  "Browse our range of premium concrete products — cabro paving blocks (60mm & 80mm), reinforced culverts, and concrete fencing posts. Factory-direct supply across Kenya.";
+  "60mm and 80mm cabro paving blocks, kerbs, grass pavers, culverts and fencing posts made in our own factory. Delivered and installed across Kenya. Ask for a free quote on WhatsApp.";
 
 export const metadata: Metadata = {
   title: { absolute: `${title} | Premium Cabro` },

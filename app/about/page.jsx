@@ -15,14 +15,14 @@ import {
 const GOLD = "#FFC20E";
 
 export const metadata = {
-  title: "About Us – Cabro Blocks & Paving Kenya",
+  title: "Cabro Block Manufacturers in Kenya – Our Factory & Crew",
   description:
-    "Premium Cabro – manufacturer of high-quality cabro paving blocks, kerbstones, grass pavers, and drainage products in Nairobi & Kiambu.",
+    "We make our own 60mm and 80mm cabro blocks, kerbs and grass pavers at our Kiambu factory, then deliver and lay them for homes, estates and businesses across Kenya. Free site visit.",
   alternates: { canonical: "/about" },
   openGraph: {
-    title: "About Premium Cabro – Cabro Blocks & Paving Kenya",
+    title: "Cabro Block Manufacturers in Kenya – Premium Cabro",
     description:
-      "Manufacturer of high-quality cabro paving blocks, kerbstones and drainage products in Nairobi & Kiambu.",
+      "Our own factory makes 60mm and 80mm cabro blocks, kerbs and grass pavers; our own crew lays them across Kenya.",
     url: "/about",
   },
 };
@@ -54,8 +54,8 @@ export default function AboutPage() {
             </span>
 
             <h1 className="mt-6 text-4xl sm:text-5xl font-extrabold text-white leading-tight">
-              Strong. Durable.{" "}
-              <span style={{ color: GOLD }}>Beautiful Pavements.</span>
+              Cabro Block Manufacturers in Kenya.{" "}
+              <span style={{ color: GOLD }}>Strong, Durable Pavements.</span>
             </h1>
 
             <p className="mt-4 text-lg text-white/75 max-w-2xl leading-relaxed">
