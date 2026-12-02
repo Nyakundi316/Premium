@@ -453,6 +453,7 @@ export default function ProjectsPage() {
                     "Defined edges",
                     "Proper drainage fall",
                   ],
+                  image: "/images/Driveways.png",
                 },
                 {
                   title: "Commercial & Industrial Yards",
@@ -462,6 +463,7 @@ export default function ProjectsPage() {
                     "Durable surface",
                     "Low maintenance",
                   ],
+                  image: "/images/industrial yard.png",
                 },
                 {
                   title: "Farm & Plot Fencing",
@@ -471,6 +473,7 @@ export default function ProjectsPage() {
                     "Termite-proof",
                     "Long-lasting perimeter",
                   ],
+                  image: "/images/fence.png",
                 },
                 {
                   title: "Roadside Drainage & Culverts",
@@ -480,11 +483,13 @@ export default function ProjectsPage() {
                     "Proper alignment",
                     "Reduced erosion",
                   ],
+                  image: "/images/kerbs-drainage.jpg",
                 },
                 {
                   title: "Retaining Walls & Slopes",
                   desc: "Retaining wall blocks for sloping compounds and cut embankments.",
                   points: ["Stability", "Erosion control", "Clean face finish"],
+                  image: "/images/Retaining Walls.png",
                 },
                 {
                   title: "Custom Concrete Solutions",
@@ -494,29 +499,41 @@ export default function ProjectsPage() {
                     "Product recommendations",
                     "Flexible solutions",
                   ],
+                  image: "/images/Construction.jpeg",
                 },
               ].map((item) => (
                 <div
                   key={item.title}
-                  className="rounded-2xl bg-white border border-gray-200 p-4 sm:p-5 shadow-sm dark:bg-[#111827] dark:border-slate-700"
+                  className="rounded-2xl bg-white border border-gray-200 shadow-sm overflow-hidden dark:bg-[#111827] dark:border-slate-700"
                 >
-                  <h3 className="text-sm sm:text-base font-semibold text-gray-900 dark:text-white">
-                    {item.title}
-                  </h3>
-                  <p className="mt-1.5 text-xs sm:text-sm text-gray-700 dark:text-slate-300">
-                    {item.desc}
-                  </p>
-                  <ul className="mt-2.5 space-y-1.5 text-xs text-gray-700 dark:text-slate-300">
-                    {item.points.map((p) => (
-                      <li key={p} className="flex gap-2">
-                        <span
-                          className="mt-1 h-1.5 w-1.5 rounded-full"
-                          style={{ backgroundColor: BRAND_GOLD }}
-                        />
-                        <span>{p}</span>
-                      </li>
-                    ))}
-                  </ul>
+                  <div className="relative h-32 sm:h-36">
+                    <Image
+                      src={item.image}
+                      alt={item.title}
+                      fill
+                      className="object-cover"
+                      sizes="(max-width: 1024px) 100vw, 33vw"
+                    />
+                  </div>
+                  <div className="p-4 sm:p-5">
+                    <h3 className="text-sm sm:text-base font-semibold text-gray-900 dark:text-white">
+                      {item.title}
+                    </h3>
+                    <p className="mt-1.5 text-xs sm:text-sm text-gray-700 dark:text-slate-300">
+                      {item.desc}
+                    </p>
+                    <ul className="mt-2.5 space-y-1.5 text-xs text-gray-700 dark:text-slate-300">
+                      {item.points.map((p) => (
+                        <li key={p} className="flex gap-2">
+                          <span
+                            className="mt-1 h-1.5 w-1.5 rounded-full"
+                            style={{ backgroundColor: BRAND_GOLD }}
+                          />
+                          <span>{p}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
                 </div>
               ))}
             </div>
