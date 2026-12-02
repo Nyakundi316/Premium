@@ -1,10 +1,9 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { Camera, Mail, MapPin, Phone } from "lucide-react";
 import { SITE } from "../lib/site";
-
-const GOLD = "#FFC20E";
 
 export default function Footer() {
   const email = "info@premiumcabro.com";
@@ -17,22 +16,16 @@ export default function Footer() {
 
           {/* Brand */}
           <div className="md:col-span-2">
-            <div className="flex items-center gap-2.5">
-              <div
-                className="flex h-10 w-10 items-center justify-center rounded-full text-xs font-extrabold"
-                style={{ background: GOLD, color: "#0D1B30" }}
-              >
-                PM
-              </div>
-              <div className="leading-tight">
-                <p className="text-sm font-semibold uppercase tracking-[0.18em]">
-                  Premium Cabro
-                </p>
-                <p className="text-[11px] text-white/50">
-                  Cabro Blocks & Installation
-                </p>
-              </div>
-            </div>
+            <Link href="/" className="inline-block" aria-label={`${SITE.name} home`}>
+              <Image
+                src="/images/pm-logo-wide.png"
+                alt={`${SITE.name} logo`}
+                width={737}
+                height={233}
+                className="h-11 w-auto sm:h-12"
+                sizes="160px"
+              />
+            </Link>
 
             <p className="mt-4 max-w-md text-sm leading-6 text-white/55">
               Built to last — our premium cabro blocks deliver superior
